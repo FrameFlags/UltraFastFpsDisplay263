@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "ultrafastfpsdisplay263",
+  "version": "${version}",
+  "name": "Ultra Fast Fps Display",
+  "description": "A lightweight, low-overhead FPS counter overlay. Unofficial modern port by Itamio.",
+  "authors": ["Itamio"],
+  "contact": {"homepage": "https://github.com/FrameFlags/UltraFastFpsDisplay263", "sources": "https://github.com/FrameFlags/UltraFastFpsDisplay263", "issues": "https://github.com/FrameFlags/UltraFastFpsDisplay263/issues"},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {"main": ["itamio.ultrafastfpsdisplay.UltraFastFpsDisplayMod"]},
+  "depends": {"fabricloader": ">=0.16.9", "fabric-api": "*", "minecraft": "~1.21.1", "java": ">=21"}
+}

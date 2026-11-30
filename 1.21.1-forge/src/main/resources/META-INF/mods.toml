@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="ultrafastfpsdisplay263"
+version="1.0.0"
+displayName="Ultra Fast Fps Display"
+authors="Itamio"
+description='''A lightweight, low-overhead FPS counter overlay. Unofficial modern port by Itamio.'''
+
+[[dependencies.ultrafastfpsdisplay263]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ultrafastfpsdisplay263]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
